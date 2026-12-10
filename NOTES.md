@@ -1,0 +1,11 @@
+# Notes
+- Fixed case-insensitive city alias normalization in `normalize_city()`.
+- Fixed `min_years()` to extract the minimum experience from ranges like `0-2 yrs`.
+- Fixed `dedupe()` to identify duplicates using normalized company, title and city.
+- Kept the original tests unchanged; all 3 supplied tests pass.
+- Built a mobile-first fresher job feed using React, TypeScript, Vite and Tailwind CSS.
+- Added job search across title, company and city, along with a city filter using the supplied JSON data.
+- Replaced the default Vite starter UI and unused styling; skipped backend API as I chose the frontend track.
+- AI prompt: "Inspect the repository, read ISSUE.md and identify why the three tests fail without changing the tests."
+- AI prompt: "Help me fix the Python functions while preserving their names and expected behaviour."
+- AI prompt: "Guide me to build, debug and verify a responsive React + TypeScript fresher job feed with search and city filtering."
